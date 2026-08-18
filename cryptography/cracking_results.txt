@@ -1,0 +1,10 @@
+CONTROLLED DICTIONARY SIMULATION
+================================
+
+Archive: cryptography/password_protected_evidence.zip
+Target: password_protected/hidden_evidence.txt
+Attempts: 5
+Password recovered: YES
+Recovered test password: Sahil@123
+
+This simulation was performed only against fictional academic evidence created for this repository.
