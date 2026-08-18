@@ -1,0 +1,38 @@
+OPERATION PHANTOM SWIPE
+SHA-256 EVIDENCE HASH RECORD
+======================================================================
+Generated UTC: 2026-08-18T04:44:14.872443+00:00
+
+File: evidence/EVIDENCE_MANIFEST.txt
+SHA-256: 7fcad11346a7ec28333d5fce42a1a34436b85bc8a2b2d5089610ebb5204a60e6
+----------------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/.gitkeep
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+----------------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/captured_transactions.csv
+SHA-256: 09d0b86582fdca78f4a3f5032070c72033b8da23ae4d738098e53a7f9bcc4ec0
+----------------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/device_info.txt
+SHA-256: 7b76a848418410078b88e5b6eab9d24609ed954cd4f14a42ec0f9b362da75258
+----------------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/skimmer_config.txt
+SHA-256: 7a57db589877021bf3a174b84de31f437e67a44f6d9b77ee755c0755e56a7d7e
+----------------------------------------------------------------------
+File: evidence/suspect_device_02_phone/.gitkeep
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+----------------------------------------------------------------------
+File: evidence/suspect_device_02_phone/communication_log.txt
+SHA-256: 79e81c1fdbeb074b418d32c64a2cace6ad8d0ca1abbb8465a4bdfa3f9d34c4f5
+----------------------------------------------------------------------
+File: evidence/suspect_device_02_phone/device_info.txt
+SHA-256: 58b7fb5e6a9fa21d0ce545053b14e574aa18a0243fb80d8594df2fdd1db6c212
+----------------------------------------------------------------------
+File: evidence/suspect_device_02_phone/email_export.txt
+SHA-256: e12f7e89ff3e66396fb3d6b9c31131bab1c00999a84cc9dae1a27fa166e27197
+----------------------------------------------------------------------
+File: evidence/suspect_device_02_phone/fraudulent_app_log.txt
+SHA-256: b4cd8c90cebbca2f9fb38425f3dc2a88b4f77aab9a1ce4d68c4197a0ea60b57c
+----------------------------------------------------------------------
+File: evidence/suspect_device_02_phone/gps_history.txt
+SHA-256: e2d4b3a38df95398d129862684fdcbfc5c10bf2315ef5a8cbca4df8a573a9af3
+----------------------------------------------------------------------
