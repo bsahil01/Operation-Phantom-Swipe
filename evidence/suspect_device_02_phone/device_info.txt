@@ -1,0 +1,17 @@
+Evidence ID: OPS-DEV-002
+Device Type: Android Smartphone
+Model: Simulated Android Device
+Serial Number: PHN-PS-7392
+Condition: Powered on when seized
+Location: Delhi, India
+Date Seized: 2026-08-18
+Investigator: Investigator-01
+
+Installed Applications:
+- QuickPay Manager
+- CardSync
+- RemoteAdmin
+- SecureVault
+
+NOTE:
+This device and all associated data are simulated evidence.

@@ -1,0 +1,20 @@
+EMAIL ID: EMAIL-001
+DATE: 2026-08-15
+FROM: subject-a@example.test
+TO: subject-b@example.test
+SUBJECT: Transaction Data
+BODY:
+The latest transaction batch has been synchronized.
+
+---
+
+EMAIL ID: EMAIL-002
+DATE: 2026-08-17
+FROM: subject-b@example.test
+TO: subject-a@example.test
+SUBJECT: Backup
+BODY:
+Backup completed. Delete temporary copies after confirmation.
+
+NOTE:
+The .test addresses and messages are fictional.

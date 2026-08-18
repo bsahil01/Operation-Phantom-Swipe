@@ -1,0 +1,13 @@
+Evidence ID: OPS-DEV-001
+Device Type: ATM Magnetic Stripe Skimmer
+Manufacturer: Unknown
+Serial Number: SKM-PS-4821
+Condition: Powered off when seized
+Location: ATM Terminal 17, New Delhi
+Date Seized: 2026-08-18
+Investigator: Investigator-01
+
+Description:
+A suspected magnetic-stripe skimming device recovered from an ATM.
+This evidence is simulated and created exclusively for academic
+digital-forensics investigation.

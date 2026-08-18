@@ -1,0 +1,34 @@
+OPERATION PHANTOM SWIPE
+SIMULATED EVIDENCE MANIFEST
+================================
+
+Case ID: OPS-2026-001
+Investigator: Investigator-01
+Date: 2026-08-18
+
+EVIDENCE ITEM 01
+Evidence ID: OPS-DEV-001
+Description: Simulated ATM magnetic-stripe skimmer
+Source: ATM Terminal 17
+Condition: Powered off
+Status: Acquired
+
+EVIDENCE ITEM 02
+Evidence ID: OPS-DEV-002
+Description: Simulated Android smartphone
+Source: Suspect possession
+Condition: Powered on
+Status: Acquired
+
+ASSOCIATED FILES
+1. suspect_device_01_skimmer/device_info.txt
+2. suspect_device_01_skimmer/skimmer_config.txt
+3. suspect_device_01_skimmer/captured_transactions.csv
+4. suspect_device_02_phone/device_info.txt
+5. suspect_device_02_phone/fraudulent_app_log.txt
+6. suspect_device_02_phone/communication_log.txt
+7. suspect_device_02_phone/gps_history.txt
+8. suspect_device_02_phone/email_export.txt
+
+All evidence is fictional and generated for academic purposes.
+No real financial or personally identifiable information is included.

@@ -1,0 +1,11 @@
+Device ID: SKM-PS-4821
+Capture Mode: Magnetic Stripe
+Storage Mode: Local
+Encryption: Simulated AES
+Auto Delete: Disabled
+Bluetooth: Enabled
+Bluetooth Name: ATM_SYNC_17
+Last Sync: 2026-08-17T18:30:00Z
+
+NOTE:
+All information in this file is fictional.
