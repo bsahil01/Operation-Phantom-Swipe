@@ -1,0 +1,11 @@
+GPS ARTIFACTS
+=============
+
+TIMESTAMP              LATITUDE    LONGITUDE     LABEL
+2026-08-15 09:40:00    28.6139     77.2090       Location-A
+2026-08-16 08:20:00    28.4595     77.0266       Location-B
+2026-08-16 18:00:00    28.6139     77.2090       Location-A
+2026-08-17 17:30:00    28.4595     77.0266       Location-B
+
+NOTE:
+Coordinates are used as simulated investigation data.

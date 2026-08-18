@@ -1,0 +1,11 @@
+COMMUNICATION ARTIFACTS
+=======================
+
+TIMESTAMP              SENDER       RECEIVER      MESSAGE
+2026-08-15 09:55:11    SUBJECT-A    SUBJECT-B     "Sync completed."
+2026-08-16 08:40:27    SUBJECT-B    SUBJECT-A     "Move the data after midnight."
+2026-08-16 18:15:44    SUBJECT-A    SUBJECT-B     "New batch is ready."
+2026-08-17 17:50:19    SUBJECT-B    SUBJECT-A     "Use the same terminal."
+
+NOTE:
+All subjects and communications are fictional.

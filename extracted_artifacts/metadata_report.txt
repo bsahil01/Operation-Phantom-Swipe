@@ -1,0 +1,60 @@
+FILE METADATA REPORT
+====================
+
+Analysis time (UTC): 2026-08-18T05:00:32.885606+00:00
+
+File: evidence/EVIDENCE_MANIFEST.txt
+Size: 993 bytes
+Modified: 2026-08-18T04:39:39.559091+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/.gitkeep
+Size: 0 bytes
+Modified: 2026-08-18T04:33:41.439428+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/captured_transactions.csv
+Size: 329 bytes
+Modified: 2026-08-18T04:36:59.453707+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/device_info.txt
+Size: 419 bytes
+Modified: 2026-08-18T04:36:40.201492+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_01_skimmer/skimmer_config.txt
+Size: 250 bytes
+Modified: 2026-08-18T04:36:46.102675+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_02_phone/.gitkeep
+Size: 0 bytes
+Modified: 2026-08-18T04:33:41.444064+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_02_phone/communication_log.txt
+Size: 409 bytes
+Modified: 2026-08-18T04:38:00.743112+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_02_phone/device_info.txt
+Size: 377 bytes
+Modified: 2026-08-18T04:37:31.141181+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_02_phone/email_export.txt
+Size: 415 bytes
+Modified: 2026-08-18T04:38:33.847775+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_02_phone/fraudulent_app_log.txt
+Size: 374 bytes
+Modified: 2026-08-18T04:37:51.584422+00:00
+Readable: Yes
+------------------------------------------------------------
+File: evidence/suspect_device_02_phone/gps_history.txt
+Size: 356 bytes
+Modified: 2026-08-18T04:38:25.637022+00:00
+Readable: Yes
+------------------------------------------------------------

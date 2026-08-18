@@ -1,0 +1,10 @@
+EXTRACTED CARD REFERENCES
+=========================
+
+CARD-001
+CARD-002
+CARD-003
+CARD-004
+CARD-005
+
+Note: These are fictional identifiers used for this academic simulation.

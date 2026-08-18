@@ -1,0 +1,24 @@
+FORENSIC STRING SEARCH RESULTS
+==============================
+
+evidence/EVIDENCE_MANIFEST.txt:26: [transaction] 3. suspect_device_01_skimmer/captured_transactions.csv
+evidence/suspect_device_01_skimmer/captured_transactions.csv:1: [transaction] timestamp,card_reference,transaction_type,amount,atm_id
+evidence/suspect_device_01_skimmer/captured_transactions.csv:2: [CARD-] 2026-08-15T10:21:14Z,CARD-001,WITHDRAWAL,8000,ATM-017
+evidence/suspect_device_01_skimmer/captured_transactions.csv:3: [CARD-] 2026-08-15T11:42:03Z,CARD-002,WITHDRAWAL,12000,ATM-017
+evidence/suspect_device_01_skimmer/captured_transactions.csv:4: [CARD-] 2026-08-16T09:18:47Z,CARD-003,WITHDRAWAL,5000,ATM-017
+evidence/suspect_device_01_skimmer/captured_transactions.csv:5: [CARD-] 2026-08-16T14:33:21Z,CARD-004,WITHDRAWAL,15000,ATM-017
+evidence/suspect_device_01_skimmer/captured_transactions.csv:6: [CARD-] 2026-08-17T18:09:12Z,CARD-005,WITHDRAWAL,10000,ATM-017
+evidence/suspect_device_01_skimmer/skimmer_config.txt:5: [Delete] Auto Delete: Disabled
+evidence/suspect_device_01_skimmer/skimmer_config.txt:7: [ATM_SYNC] Bluetooth Name: ATM_SYNC_17
+evidence/suspect_device_02_phone/email_export.txt:5: [transaction] SUBJECT: Transaction Data
+evidence/suspect_device_02_phone/email_export.txt:7: [transaction] The latest transaction batch has been synchronized.
+evidence/suspect_device_02_phone/email_export.txt:7: [synchronized] The latest transaction batch has been synchronized.
+evidence/suspect_device_02_phone/email_export.txt:15: [backup] SUBJECT: Backup
+evidence/suspect_device_02_phone/email_export.txt:17: [backup] Backup completed. Delete temporary copies after confirmation.
+evidence/suspect_device_02_phone/email_export.txt:17: [Delete] Backup completed. Delete temporary copies after confirmation.
+evidence/suspect_device_02_phone/fraudulent_app_log.txt:2: [CARD-] [2026-08-15 10:26:17] Imported transaction batch CARD-001
+evidence/suspect_device_02_phone/fraudulent_app_log.txt:2: [transaction] [2026-08-15 10:26:17] Imported transaction batch CARD-001
+evidence/suspect_device_02_phone/fraudulent_app_log.txt:3: [CARD-] [2026-08-15 11:45:29] Imported transaction batch CARD-002
+evidence/suspect_device_02_phone/fraudulent_app_log.txt:3: [transaction] [2026-08-15 11:45:29] Imported transaction batch CARD-002
+evidence/suspect_device_02_phone/fraudulent_app_log.txt:4: [ATM_SYNC] [2026-08-16 09:21:03] CardSync connected to ATM_SYNC_17
+evidence/suspect_device_02_phone/fraudulent_app_log.txt:6: [backup] [2026-08-17 18:35:42] SecureVault backup completed
