@@ -1,0 +1,74 @@
+name: Validate Operation Phantom Swipe
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate repository structure
+        run: |
+          set -e
+
+          required_dirs=(
+            "evidence"
+            "chain_of_custody"
+            "cryptography"
+            "extracted_artifacts"
+            "hashes"
+            "report"
+            "screenshots"
+            "scripts"
+          )
+
+          required_files=(
+            ".gitignore"
+            "README.md"
+            "hashes/SHA256_hashes.txt"
+            "chain_of_custody/evidence_acquisition.md"
+            "chain_of_custody/chain_of_custody.md"
+            "scripts/generate_hashes.py"
+            "scripts/forensic_search.py"
+            "report/cybercrime_legal_mapping.md"
+            "report/Operation_Phantom_Swipe_Report.md"
+          )
+
+          echo "Checking required directories..."
+
+          for dir in "${required_dirs[@]}"; do
+            test -d "$dir" || {
+              echo "Missing directory: $dir"
+              exit 1
+            }
+            echo "OK: $dir"
+          done
+
+          echo "Checking required files..."
+
+          for file in "${required_files[@]}"; do
+            test -f "$file" || {
+              echo "Missing file: $file"
+              exit 1
+            }
+            echo "OK: $file"
+          done
+
+          echo "Checking extracted artifacts..."
+
+          artifact_count=$(find extracted_artifacts -type f | wc -l | tr -d ' ')
+
+          if [ "$artifact_count" -lt 5 ]; then
+            echo "Expected at least 5 extracted artifacts, found $artifact_count"
+            exit 1
+          fi
+
+          echo "Extracted artifacts: $artifact_count"
+          echo "Repository validation PASSED."
